@@ -1,1 +1,1 @@
-# AOR2-Project
+The goal of this project is to implement a custom hypervisor using the Kernel‑based Virtual Machine (KVM) API. The hypervisor is developed in C/C++ and provides a foundation for managing virtual machines at the kernel level. The project demonstrates low‑level virtualization concepts, interaction with the Linux kernel, and efficient resource management for virtualized environments.
